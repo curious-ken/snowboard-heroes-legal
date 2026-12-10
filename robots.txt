@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://curious-ken.github.io/snowboard-heroes-legal/sitemap.xml
